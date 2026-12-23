@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://irfanbuildz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-irfanbuildz.vercel.app-138a3f?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://irfanbuildz.pages.dev"><img src="https://img.shields.io/badge/Portfolio-irfanbuildz.pages.dev-138a3f?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/irfan-ahammad-j"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:irfanahammadj@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -61,7 +61,7 @@ Django store with Google sign-in, cart, checkout and order tracking.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Portfolio](https://github.com/irfanahmed0019/irfan-portfolio) | My personal site, responsive on phones. [Live](https://irfanbuildz.vercel.app) | HTML, CSS, JavaScript |
+| [Portfolio](https://github.com/irfanahmed0019/irfan-portfolio) | My personal site, responsive on phones. [Live](https://irfanbuildz.pages.dev) | HTML, CSS, JavaScript |
 | [Phishing Email Detection](https://github.com/irfanahmed0019/phishing-email-detection-model) | Classifies emails as phishing or safe using TF-IDF and Multinomial Naive Bayes | Python, scikit-learn |
 | [Student Performance Prediction](https://github.com/irfanahmed0019/student-performance-prediction-ml) | Compares Logistic Regression, Random Forest and KNN (best: KNN, 86.5% accuracy) | Python, scikit-learn |
 | [Secure RBAC Authentication](https://github.com/irfanahmed0019/secure-rbac-authentication-system) | Role-based access control with bcrypt hashing and admin dashboards | Python, Streamlit, SQLite |
@@ -93,4 +93,4 @@ Django store with Google sign-in, cart, checkout and order tracking.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/irfan-ahammad-j) | [Portfolio](https://irfanbuildz.vercel.app) | [irfanahammadj@gmail.com](mailto:irfanahammadj@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/irfan-ahammad-j) | [Portfolio](https://irfanbuildz.pages.dev) | [irfanahammadj@gmail.com](mailto:irfanahammadj@gmail.com)
